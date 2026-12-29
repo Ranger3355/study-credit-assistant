@@ -1,0 +1,10 @@
+Chinese text recognition model ch_PP-OCRv4_rec_infer.onnx
+PaddleOCR authors and RapidAI RapidOCR contributors
+https://github.com/PaddlePaddle/PaddleOCR
+https://github.com/RapidAI/RapidOCR
+https://pypi.org/project/rapidocr-onnxruntime/1.4.4/
+Distributed unmodified from rapidocr_onnxruntime-1.4.4-py3-none-any.whl, rapidocr_onnxruntime/models/
+Wheel SHA-256 971d7d5f223a7a808662229df1ef69893809d8457d834e6373d3854bc1782cbf
+Model SHA-256 48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b
+Apache License, Version 2.0. See LICENSE.txt (PP-OCR-LICENSE.txt in the Windows package).
+Only the recognition model and its embedded alphabet are used. No Python runtime is needed.

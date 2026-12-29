@@ -1,0 +1,8 @@
+{
+ "name":"credit-assistant-local-test",
+ "version":"0.0.0-local.1",
+ "private":true,
+ "type":"module",
+ "scripts":{"start":"node server.mjs"},
+ "dependencies":{"node-llama-cpp":"3.22.4"}
+}

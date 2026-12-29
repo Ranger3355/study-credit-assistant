@@ -1,0 +1,5 @@
+# Read only installation metadata. Never start the client or inspect window contents.
+$found = Get-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\Weixin','HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\Weixin','HKLM:\Software\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\Weixin','HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\WeChat','HKLM:\Software\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\WeChat' -ErrorAction SilentlyContinue | Select-Object -First 1
+$client=Get-Process -Name Weixin,WeChat -ErrorAction SilentlyContinue | Select-Object -First 1
+$win=Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion'
+[pscustomobject]@{ build="$($win.CurrentBuild).$($win.UBR)";release=$win.DisplayVersion;arch=$env:PROCESSOR_ARCHITECTURE;installed=$found.DisplayVersion;running=[bool]$client;reader=$false } | ConvertTo-Json -Compress

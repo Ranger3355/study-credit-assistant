@@ -1,0 +1,79 @@
+{
+  "quality": {
+    "components": [
+      {
+        "name": "素养甲"
+      },
+      {
+        "name": "素养乙"
+      },
+      {
+        "name": "素养丙"
+      },
+      {
+        "name": "素养丁"
+      },
+      {
+        "name": "素养戊"
+      }
+    ],
+    "profiles": [
+      {
+        "id": "模拟甲组",
+        "targets": [
+          35,
+          35,
+          10,
+          10,
+          10
+        ],
+        "required_fraction": 1
+      },
+      {
+        "id": "模拟乙组",
+        "targets": [
+          18,
+          18,
+          5,
+          5,
+          5
+        ],
+        "required_fraction": 0.5
+      }
+    ]
+  },
+  "fictional_screen": {
+    "points": [
+      10,
+      21,
+      5,
+      8,
+      3
+    ],
+    "remaining": [
+      25,
+      14,
+      5,
+      2,
+      7
+    ]
+  },
+  "activation": {
+    "source_page_pair": {
+      "pdf": 163,
+      "printed": 156
+    }
+  },
+  "labor": {
+    "thresholds": [
+      {
+        "min_inclusive": 45,
+        "eligible_award": 0.5
+      },
+      {
+        "min_inclusive": 88,
+        "eligible_award": 2
+      }
+    ]
+  }
+}
