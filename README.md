@@ -8,10 +8,12 @@
 
 ## 下载与试用
 
-在仓库的 **Releases** 中找到 `v0.1.0-alpha.2`，下载 `学分助手-Setup-x64.exe` 和 `SHA256SUMS.txt`。安装器未签名。请先核对来源，在下载目录运行以下 PowerShell 命令，确认哈希与清单一致。源码压缩包供开发者使用。
+从 [GitHub Releases](https://github.com/Ranger3355/study-credit-assistant/releases) 获取安装包和后续更新。在 [v0.1.0-alpha.2 的附件](https://github.com/Ranger3355/study-credit-assistant/releases/tag/v0.1.0-alpha.2) 中下载 `study-credit-assistant-Setup-x64.exe` 和 `SHA256SUMS.txt`。源码压缩包供开发者使用。
+
+安装器未签名。请先核对下载来源，在下载目录运行以下 PowerShell 命令，确认两个 SHA-256 值一致后再安装。
 
 ```powershell
-Get-FileHash -LiteralPath '.\学分助手-Setup-x64.exe' -Algorithm SHA256
+(Get-FileHash -LiteralPath '.\study-credit-assistant-Setup-x64.exe' -Algorithm SHA256).Hash
 Get-Content -LiteralPath '.\SHA256SUMS.txt' -Encoding UTF8
 ```
 
